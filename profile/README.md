@@ -61,4 +61,4 @@ Connect any remote MCP client directly to `https://posttu.com/api/v1/mcp` using 
 - **Developer Docs**: [docs.posttu.com](https://docs.posttu.com)
 - **MCP Server Guide**: [docs.posttu.com/mcp-server](https://docs.posttu.com/mcp-server)
 - **Integrations Directory**: [posttu.com/integrations](https://posttu.com/integrations)
-- **X (Twitter)**: [@posttuapp](https://x.com/posttuapp)
+- **X (Twitter)**: [@posttuapp](https://x.com/posttu_)
