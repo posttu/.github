@@ -1,6 +1,6 @@
 # Posttu
 
-**Unified Social Media API, 675+ Remote MCP Tools & Workflow Automation across 18+ Platforms.**
+**Unified Social Media API, 675+ Remote MCP Tools & Workflow Automation across 20+ Platforms.**
 
 [![Website](https://img.shields.io/badge/Website-posttu.com-6D28D9?style=flat-square)](https://posttu.com)
 [![Docs](https://img.shields.io/badge/Docs-docs.posttu.com-111827?style=flat-square)](https://docs.posttu.com)
@@ -35,7 +35,7 @@ Connect any remote MCP client directly to `https://posttu.com/api/v1/mcp` using 
 
 ---
 
-## Supported Platforms (18+ Channels)
+## Supported Platforms (20+ Channels)
 
 | Category | Platforms | Capabilities |
 | :--- | :--- | :--- |
